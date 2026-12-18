@@ -17,7 +17,6 @@
 - [나이스 생활통지표 조회 및 출력](neis-tongjipyo-print/SKILL.md) — 생활통지표 출력 순서(기본순서)·2쪽 모아찍기 점검
 - [K-에듀파인 공문 조회](k-edufine-docs/SKILL.md) — 문서진행·결재대기·공람 공문 목록 확인 및 핵심 요약
 - [이알리미 수신대상 추가](ealimi-recipients/SKILL.md) — 학생 명단으로 학부모를 찾아 수신대상 추가, 예약발송·발신자 그룹·임시저장 확인
-- [한국 학교 행정 시스템](korean-school-admin/SKILL.md) — 업무포털·나이스·K-에듀파인 작업 규칙
 - [기안문 작성](gianmun-format/SKILL.md) — 공문서 작성법·예시 기준 기안문 작성, 가정통신문을 올리면 참고해서 작성
 - [경기도교육청 나이스복무상신](gyeonggi-neis-bokmu/SKILL.md) — EVPN 접속·조퇴 결재선·연락처 입력·승인요청/상신 확인
 
