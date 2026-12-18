@@ -5,6 +5,7 @@
 
 ## 스킬 목록
 - [나이스 복무 신청](neis-bokmu/SKILL.md) — 인천 업무포털 나이스에서 육아시간 등 복무 신청
+- [나이스 개인출장 신청](neis-chuljang/SKILL.md) — 관내·관외·주말 출장 신청 및 결재선(교감/교장) 지정
 - [나이스 전보 내신서 작성](neis-jeonbo-naesinseo/SKILL.md) — 관내전보 내신서 입력, 희망지·가산점 확인
 - [나이스 일일출결 조회 및 입력](neis-attendance/SKILL.md) — 일일출결·연속결석 조회, 출결 구분·비고(사유) 등록
 - [나이스 학교스포츠클럽 관리](neis-sports-club/SKILL.md) — 스포츠클럽 구성원(전입생) 추가 및 전체 학생 활동내역 입력
@@ -13,6 +14,7 @@
 - [나이스 교과 평어 안전 수정](neis-subject-edit/SKILL.md) — 학기말종합의견 수정 후 부분 일괄삭제→일괄저장 및 영재 문구 입력
 - [나이스 창체·봉사활동 관리](neis-changche-edit/SKILL.md) — 창체 학생부자료기록 줄바꿈 유지 수정 및 나눔포털 봉사 2단계 반영
 - [나이스 개근 입력 및 전체반영](neis-kaegeun-reflect/SKILL.md) — 출결특기사항 개근 입력, 학생부반영 및 생활통지표 자료반영
+- [나이스 생활통지표 조회 및 출력](neis-tongjipyo-print/SKILL.md) — 생활통지표 출력 순서(기본순서)·2쪽 모아찍기 점검
 - [K-에듀파인 공문 조회](k-edufine-docs/SKILL.md) — 문서진행·결재대기·공람 공문 목록 확인 및 핵심 요약
 
 ## 새 스킬 추가
