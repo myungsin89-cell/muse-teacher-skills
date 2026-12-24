@@ -4,6 +4,7 @@
 개인정보는 넣지 않습니다.
 
 ## 스킬 목록
+- [나이스 연수시간 확인](neis-yeonsu-check/SKILL.md) — 나이스 연수 이수 내역·총 차시·이수번호 확인
 - [나이스 복무 신청](neis-bokmu/SKILL.md) — 인천 업무포털 나이스에서 육아시간 등 복무 신청
 - [나이스 개인출장 신청](neis-chuljang/SKILL.md) — 관내·관외·주말 출장 신청 및 결재선(교감/교장) 지정
 - [나이스 전보 내신서 작성](neis-jeonbo-naesinseo/SKILL.md) — 관내전보 내신서 입력, 희망지·가산점 확인
